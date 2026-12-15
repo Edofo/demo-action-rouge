@@ -1,0 +1,10 @@
+{
+  "name": "demo-action-rouge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Démo J5 : une dépendance vulnérable fait échouer le pipeline.",
+  "main": "index.js",
+  "dependencies": {
+    "minimist": "1.2.5"
+  }
+}
