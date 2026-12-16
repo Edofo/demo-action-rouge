@@ -5,6 +5,6 @@
   "description": "Démo J5 : une dépendance vulnérable fait échouer le pipeline.",
   "main": "index.js",
   "dependencies": {
-    "minimist": "1.2.5"
+    "minimist": "^1.2.8"
   }
 }
